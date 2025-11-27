@@ -1,0 +1,53 @@
+[gd_scene load_steps=4 format=3 uid="uid://bf11yl4iurmmd"]
+
+[ext_resource type="Script" uid="uid://c65svfc4kr4s" path="res://Scripts/game_over.gd" id="1_m5628"]
+[ext_resource type="FontFile" uid="uid://xe45rkqfcnsc" path="res://Assets/GUI and FONT wooobbli/VroteirFont-Regular 2.ttf" id="2_k52d1"]
+[ext_resource type="Texture2D" uid="uid://2k3db1tgdknv" path="res://Assets/itch.io/banner itchio.png" id="2_ktc4i"]
+
+[node name="GameOver" type="Node2D"]
+script = ExtResource("1_m5628")
+
+[node name="bg" type="Sprite2D" parent="."]
+position = Vector2(-988, -188)
+scale = Vector2(5.3693457, 7.3023114)
+texture = ExtResource("2_ktc4i")
+
+[node name="Area2D" type="Sprite2D" parent="."]
+
+[node name="MenuButton" type="Button" parent="Area2D"]
+offset_left = 434.0
+offset_top = 294.0
+offset_right = 1746.0
+offset_bottom = 1006.0
+scale = Vector2(0.20022082, 0.20022082)
+theme_override_colors/font_color = Color(0.92941177, 0.627451, 0.28627452, 1)
+theme_override_fonts/font = ExtResource("2_k52d1")
+theme_override_font_sizes/font_size = 1000
+keep_pressed_outside = true
+text = "Menu"
+flat = true
+
+[node name="Label" type="Label" parent="Area2D"]
+offset_left = 119.0
+offset_top = 53.0
+offset_right = 1076.0
+offset_bottom = 265.0
+theme_override_fonts/font = ExtResource("2_k52d1")
+theme_override_font_sizes/font_size = 300
+text = "GAME OVER"
+
+[node name="TryAgainButton" type="Button" parent="Area2D"]
+offset_left = 268.0
+offset_top = 437.0
+offset_right = 2805.0
+offset_bottom = 1149.0
+scale = Vector2(0.23520608, 0.23520608)
+theme_override_colors/font_color = Color(0.92941177, 0.627451, 0.28627452, 1)
+theme_override_fonts/font = ExtResource("2_k52d1")
+theme_override_font_sizes/font_size = 1000
+keep_pressed_outside = true
+text = "Try Again"
+flat = true
+
+[connection signal="pressed" from="Area2D/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="Area2D/TryAgainButton" to="." method="_on_try_again_button_pressed"]

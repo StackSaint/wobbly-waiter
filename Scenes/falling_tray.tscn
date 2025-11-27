@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://do4dkw2ruu3ti"]
+
+[ext_resource type="Texture2D" uid="uid://rumwt2vcyxrg" path="res://Assets/TRYGIM/Untitled 28_202511231552_15605.png" id="1_s2uas"]
+[ext_resource type="Texture2D" uid="uid://bheumm3ibi1d4" path="res://Assets/TRYGIM/Untitled 28_202511231552_54691.png" id="2_vwlmb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwlmb"]
+size = Vector2(20.812809, 29)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xwcme"]
+radius = 79.694824
+height = 700.6113
+
+[node name="FallingTray" type="RigidBody2D"]
+
+[node name="TraySprite" type="Sprite2D" parent="."]
+position = Vector2(624, 593)
+scale = Vector2(0.15987104, 0.22979246)
+texture = ExtResource("1_s2uas")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TraySprite"]
+position = Vector2(-194.005, 5)
+scale = Vector2(51.785664, 1)
+shape = SubResource("RectangleShape2D_vwlmb")
+
+[node name="Plate" type="Sprite2D" parent="."]
+position = Vector2(646.5969, 598.62683)
+rotation = -0.09710218
+scale = Vector2(0.16311513, 0.16311513)
+texture = ExtResource("2_vwlmb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plate"]
+position = Vector2(-296.47043, -155.93295)
+rotation = -1.4832042
+shape = SubResource("CapsuleShape2D_xwcme")

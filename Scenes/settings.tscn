@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://mhc4uxojkd21"]
+
+[ext_resource type="Script" uid="uid://bd7sro8g8fawv" path="res://Scripts/settings.gd" id="1_lhmql"]
+[ext_resource type="Texture2D" uid="uid://2k3db1tgdknv" path="res://Assets/itch.io/banner itchio.png" id="2_i44u3"]
+[ext_resource type="FontFile" uid="uid://xe45rkqfcnsc" path="res://Assets/GUI and FONT wooobbli/VroteirFont-Regular 2.ttf" id="3_lhmql"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lhmql")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-925, 199)
+scale = Vector2(5.168477, 5.168477)
+texture = ExtResource("2_i44u3")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 118.0
+offset_right = 873.0
+offset_bottom = 330.0
+theme_override_fonts/font = ExtResource("3_lhmql")
+theme_override_font_sizes/font_size = 300
+text = "Volume :"
+
+[node name="VolumeSlider" type="HSlider" parent="."]
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 0
+offset_left = 144.0
+offset_top = 243.00003
+offset_right = 644.0
+offset_bottom = 443.00003
+scale = Vector2(1.5545413, 1.5872374)
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[connection signal="value_changed" from="VolumeSlider" to="." method="_on_volume_slider_value_changed"]

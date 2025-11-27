@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dmql0pc8pkldr"
+path="res://.godot/imported/tick_002.ogg-97c54f8faa4cc79d7fc9e828ace1c799.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Game SFX!/tick_002.ogg"
+dest_files=["res://.godot/imported/tick_002.ogg-97c54f8faa4cc79d7fc9e828ace1c799.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

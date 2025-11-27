@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cixfo27l64moh"
+path="res://.godot/imported/toggle_002.ogg-661c6d45e7e61dd3d726beecc57e1f20.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Game SFX!/toggle_002.ogg"
+dest_files=["res://.godot/imported/toggle_002.ogg-661c6d45e7e61dd3d726beecc57e1f20.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,249 @@
+[gd_scene load_steps=47 format=3 uid="uid://818d6ravfo1h"]
+
+[ext_resource type="Script" uid="uid://bb321f8qv06cd" path="res://Scripts/RestaurantController.gd" id="1_yiosm"]
+[ext_resource type="Texture2D" uid="uid://drhf613uapl04" path="res://Assets/GUI and FONT wooobbli/uh the bar/IMG_5826.PNG" id="2_2u40p"]
+[ext_resource type="PackedScene" uid="uid://dvsi8oogq1tf7" path="res://Scenes/costumer.tscn" id="2_euvhj"]
+[ext_resource type="Texture2D" uid="uid://ce2o8q4vs5fw2" path="res://Assets/GUI and FONT wooobbli/uh the bar/IMG_5827.PNG" id="3_7g0bs"]
+[ext_resource type="Texture2D" uid="uid://dwkkwxetsqjrb" path="res://Assets/GUI and FONT wooobbli/combo & scoring/0.png" id="3_fesgh"]
+[ext_resource type="Texture2D" uid="uid://cekq3im5tcgp2" path="res://Assets/1st PROJECT (neinth)/chicken.png" id="3_iq7pb"]
+[ext_resource type="Texture2D" uid="uid://d3racp1l40tvg" path="res://Assets/1st PROJECT (neinth)/in game bg 2.png" id="4_euvhj"]
+[ext_resource type="Texture2D" uid="uid://dtyy5k5wfx5e2" path="res://Assets/GUI and FONT wooobbli/combo & scoring/1.png" id="4_m4i5x"]
+[ext_resource type="Texture2D" uid="uid://cswwiuhya2vp4" path="res://Assets/1st PROJECT (neinth)/fih.png" id="4_uc4sk"]
+[ext_resource type="Texture2D" uid="uid://ch40kkjecf0f2" path="res://Assets/1st PROJECT (neinth)/spaghetti.png" id="5_3n0a0"]
+[ext_resource type="Texture2D" uid="uid://rmvby50pb0rx" path="res://Assets/GUI and FONT wooobbli/combo & scoring/2.png" id="5_5i3t3"]
+[ext_resource type="Texture2D" uid="uid://bqiyww1pyhkgw" path="res://Assets/1st PROJECT (neinth)/buttler sprite/buttler sprite 2.png" id="5_7g0bs"]
+[ext_resource type="Texture2D" uid="uid://rumwt2vcyxrg" path="res://Assets/TRYGIM/Untitled 28_202511231552_15605.png" id="5_62x4v"]
+[ext_resource type="Texture2D" uid="uid://bcdt6a38t550n" path="res://Assets/GUI and FONT wooobbli/combo & scoring/3.png" id="6_dp61a"]
+[ext_resource type="Texture2D" uid="uid://dmp2g6preum1r" path="res://Assets/1st PROJECT (neinth)/Steak.png" id="6_wrqel"]
+[ext_resource type="Texture2D" uid="uid://dbnmu4h6j7u7a" path="res://Assets/1st PROJECT (neinth)/Wine.png" id="7_p0b2o"]
+[ext_resource type="Texture2D" uid="uid://b1gmcya5di87p" path="res://Assets/GUI and FONT wooobbli/combo & scoring/4.png" id="7_yslef"]
+[ext_resource type="Texture2D" uid="uid://8ydaqbt73i3f" path="res://Assets/GUI and FONT wooobbli/combo & scoring/5.png" id="8_iycaj"]
+[ext_resource type="Texture2D" uid="uid://dnn32k6a7hdiy" path="res://Assets/GUI and FONT wooobbli/combo & scoring/6.png" id="9_1dyke"]
+[ext_resource type="Texture2D" uid="uid://irfd3j5ejgdk" path="res://Assets/GUI and FONT wooobbli/combo & scoring/7.png" id="10_1gafg"]
+[ext_resource type="FontFile" uid="uid://xe45rkqfcnsc" path="res://Assets/GUI and FONT wooobbli/VroteirFont-Regular 2.ttf" id="10_wrqel"]
+[ext_resource type="Texture2D" uid="uid://tkibfhrc5lua" path="res://Assets/GUI and FONT wooobbli/combo & scoring/8.png" id="11_k2vjm"]
+[ext_resource type="Texture2D" uid="uid://d3apgyr61v5k7" path="res://Assets/1st PROJECT (neinth)/buttler sprite/buttler sprite 1.png" id="12_iq7pb"]
+[ext_resource type="Texture2D" uid="uid://cpk4tappdud4i" path="res://Assets/GUI and FONT wooobbli/combo & scoring/9.png" id="12_k2jlk"]
+[ext_resource type="Texture2D" uid="uid://c423llo45um8q" path="res://Assets/GUI and FONT wooobbli/combo & scoring/C.png" id="13_wtavs"]
+[ext_resource type="Texture2D" uid="uid://cnhl151hcsk87" path="res://Assets/1st PROJECT (neinth)/buttler sprite/buttler sprite 3.png" id="14_3n0a0"]
+[ext_resource type="Texture2D" uid="uid://ehk7wll1tbwp" path="res://Assets/GUI and FONT wooobbli/combo & scoring/B.png" id="14_20xtt"]
+[ext_resource type="Texture2D" uid="uid://b46qb4juf7ujn" path="res://Assets/GUI and FONT wooobbli/combo & scoring/A.png" id="15_dd5sd"]
+[ext_resource type="Texture2D" uid="uid://cuggr8njqnpmk" path="res://Assets/GUI and FONT wooobbli/combo & scoring/S.png" id="16_80crh"]
+[ext_resource type="Texture2D" uid="uid://bejgvya33n8c4" path="res://Assets/Heart.png" id="17_m4i5x"]
+[ext_resource type="Texture2D" uid="uid://b7w5d6x3banab" path="res://Assets/GUI and FONT wooobbli/combo & scoring/Serve!.png" id="23_iycaj"]
+[ext_resource type="Texture2D" uid="uid://bt36pxdvkdwni" path="res://Assets/1st PROJECT (neinth)/Soda.png" id="23_k2jlk"]
+[ext_resource type="Texture2D" uid="uid://hgx36gpxyqeg" path="res://Assets/GUI and FONT wooobbli/combo & scoring/Good!.png" id="24_1dyke"]
+[ext_resource type="Texture2D" uid="uid://b8x1qe32q71l2" path="res://Assets/1st PROJECT (neinth)/Salad.png" id="24_wtavs"]
+[ext_resource type="Texture2D" uid="uid://brlwgfcyn2m8l" path="res://Assets/GUI and FONT wooobbli/combo & scoring/Fumble!.png" id="25_1gafg"]
+[ext_resource type="Texture2D" uid="uid://cqr6g4irop73v" path="res://Assets/1st PROJECT (neinth)/Pizza.png" id="25_20xtt"]
+[ext_resource type="Texture2D" uid="uid://gs8rcmpw6vdb" path="res://Assets/1st PROJECT (neinth)/Cake.png" id="26_dd5sd"]
+[ext_resource type="Texture2D" uid="uid://dmulmyddkhksj" path="res://Assets/GUI and FONT wooobbli/combo & scoring/combo.png" id="26_k2vjm"]
+[ext_resource type="PackedScene" uid="uid://do4dkw2ruu3ti" path="res://Scenes/falling_tray.tscn" id="32_i5lf5"]
+[ext_resource type="AudioStream" uid="uid://c2rggwm8o7wjs" path="res://Assets/Game SFX!/plate_fall.mp3" id="33_5r3ur"]
+[ext_resource type="Texture2D" uid="uid://bboh0mnh8qyo7" path="res://Assets/Wooden Background.png" id="34_wtavs"]
+[ext_resource type="Texture2D" uid="uid://bheumm3ibi1d4" path="res://Assets/TRYGIM/Untitled 28_202511231552_54691.png" id="39_qhhjx"]
+[ext_resource type="PackedScene" uid="uid://bkpt20s1tjbqx" path="res://Scenes/pause_menu.tscn" id="40_20xtt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_20xtt"]
+texture = ExtResource("34_wtavs")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wrqel"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_iq7pb")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_iq7pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7g0bs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3n0a0")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3n0a0"]
+radius = 2389.672
+
+[node name="Restaurant" type="Node2D" node_paths=PackedStringArray("butler", "tray_pivot", "wobble_needle", "tray_ui", "background_scroller", "tray_count_label", "score_container", "rank_icon", "lives_container", "restaurant_timer_label", "sliding_plate")]
+position = Vector2(571, 322)
+scale = Vector2(0.30020067, 0.30020067)
+script = ExtResource("1_yiosm")
+customer_prefab = ExtResource("2_euvhj")
+butler = NodePath("Butler")
+tray_pivot = NodePath("Butler/TrayPivot")
+wobble_needle = NodePath("CanvasLayer/WobbleBackground/WobbleNeedle")
+tray_ui = NodePath("CanvasLayer/TrayIcons")
+background_scroller = NodePath("ParallaxBackground")
+tray_count_label = NodePath("CanvasLayer/LivesLabel")
+score_container = NodePath("CanvasLayer/TopRightUI/ScoreContainer")
+rank_icon = NodePath("CanvasLayer/TopRightUI/RankIcon")
+lives_container = NodePath("CanvasLayer/LivesContainer")
+restaurant_timer_label = NodePath("CanvasLayer/Label")
+number_sprites = Array[Texture2D]([ExtResource("3_fesgh"), ExtResource("4_m4i5x"), ExtResource("5_5i3t3"), ExtResource("6_dp61a"), ExtResource("7_yslef"), ExtResource("8_iycaj"), ExtResource("9_1dyke"), ExtResource("10_1gafg"), ExtResource("11_k2vjm"), ExtResource("12_k2jlk")])
+rank_sprites = Array[Texture2D]([ExtResource("13_wtavs"), ExtResource("14_20xtt"), ExtResource("15_dd5sd"), ExtResource("16_80crh")])
+heart_texture = ExtResource("17_m4i5x")
+custom_font = ExtResource("10_wrqel")
+food_sprites = Array[Texture2D]([ExtResource("3_iq7pb"), ExtResource("4_uc4sk"), ExtResource("5_3n0a0"), ExtResource("6_wrqel"), ExtResource("7_p0b2o"), ExtResource("23_k2jlk"), ExtResource("24_wtavs"), ExtResource("25_20xtt"), ExtResource("26_dd5sd")])
+butler_left_x = -900.0
+butler_right_x = 1000.0
+ui_slide_distance = 1000.0
+popup_serve = ExtResource("23_iycaj")
+popup_good = ExtResource("24_1dyke")
+popup_fumble = ExtResource("25_1gafg")
+popup_combo = ExtResource("26_k2vjm")
+falling_tray_scene = ExtResource("32_i5lf5")
+crash_sfx = ExtResource("33_5r3ur")
+sliding_plate = NodePath("Butler/TrayPivot/Plate")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TrayBackground" type="PanelContainer" parent="CanvasLayer"]
+modulate = Color(1, 1, 1, 0.5803922)
+offset_left = 899.0
+offset_top = 80.0
+offset_right = 939.0
+offset_bottom = 120.0
+scale = Vector2(6.039126, 13.494344)
+theme_override_styles/panel = SubResource("StyleBoxTexture_20xtt")
+
+[node name="TrayIcons" type="VBoxContainer" parent="CanvasLayer"]
+modulate = Color(1, 1, 1, 0.6)
+visibility_layer = 2
+offset_left = 905.00006
+offset_top = 128.0
+offset_right = 1671.1543
+offset_bottom = 1517.0708
+scale = Vector2(0.22019823, 0.30020067)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = -250
+alignment = 1
+
+[node name="Tray Text" type="Label" parent="CanvasLayer"]
+offset_left = 924.0
+offset_top = 55.0
+offset_right = 1108.0
+offset_bottom = 133.0
+theme_override_fonts/font = ExtResource("10_wrqel")
+theme_override_font_sizes/font_size = 73
+text = "Tray : "
+
+[node name="LivesLabel" type="Label" parent="CanvasLayer"]
+offset_left = 1052.0
+offset_top = 50.0
+offset_right = 1236.0
+offset_bottom = 128.0
+theme_override_fonts/font = ExtResource("10_wrqel")
+theme_override_font_sizes/font_size = 39
+text = "0/5"
+
+[node name="WobbleBackground" type="TextureRect" parent="CanvasLayer"]
+offset_left = 25.0
+offset_top = 466.0
+offset_right = 2445.0
+offset_bottom = 2134.0
+scale = Vector2(0.15838468, 0.15838468)
+texture = ExtResource("2_2u40p")
+stretch_mode = 5
+
+[node name="WobbleNeedle" type="TextureRect" parent="CanvasLayer/WobbleBackground"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+pivot_offset = Vector2(100, 100)
+texture = ExtResource("3_7g0bs")
+
+[node name="LivesContainer" type="HBoxContainer" parent="CanvasLayer"]
+offset_left = 55.0
+offset_top = 524.0
+offset_right = 350.2
+offset_bottom = 559.0
+theme_override_constants/separation = 0
+
+[node name="TopRightUI" type="HBoxContainer" parent="CanvasLayer"]
+offset_left = 20.0
+offset_top = -45.0
+offset_right = 190.0
+offset_bottom = 80.0
+theme_override_constants/separation = 10
+
+[node name="ScoreContainer" type="HBoxContainer" parent="CanvasLayer/TopRightUI"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = -30
+
+[node name="RankIcon" type="TextureRect" parent="CanvasLayer/TopRightUI"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 24.0
+offset_top = 345.0
+offset_right = 144.0
+offset_bottom = 423.0
+
+[node name="Background" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(6.6622314, 6.6622314)
+texture = ExtResource("4_euvhj")
+
+[node name="CustomerSpawner" type="Node" parent="."]
+
+[node name="Timer" type="Timer" parent="CustomerSpawner"]
+wait_time = 7.0
+autostart = true
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_mirroring = Vector2(0, 752)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(579, 329)
+scale = Vector2(0.34839433, 0.34839433)
+texture = ExtResource("4_euvhj")
+
+[node name="Butler" type="Area2D" parent="."]
+scale = Vector2(0.3113026, 0.3113026)
+
+[node name="TrayPivot" type="Node2D" parent="Butler"]
+position = Vector2(192.60944, 2610.9312)
+scale = Vector2(3.2123086, 3.2123086)
+
+[node name="TraySprite" type="Sprite2D" parent="Butler/TrayPivot"]
+position = Vector2(114, 87)
+scale = Vector2(0.5600003, 1)
+texture = ExtResource("5_62x4v")
+
+[node name="Plate" type="Sprite2D" parent="Butler/TrayPivot"]
+position = Vector2(186.5419, 106.59516)
+rotation = -0.09710218
+scale = Vector2(0.56771517, 0.56771517)
+texture = ExtResource("39_qhhjx")
+
+[node name="Butler" type="AnimatedSprite2D" parent="Butler"]
+sprite_frames = SubResource("SpriteFrames_wrqel")
+animation = &"walk"
+autoplay = "walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Butler"]
+shape = SubResource("CircleShape2D_3n0a0")
+
+[node name="PauseMenu" parent="." instance=ExtResource("40_20xtt")]
+visible = false
+
+[connection signal="timeout" from="CustomerSpawner/Timer" to="." method="_on_spawn_timer_timeout"]

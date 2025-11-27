@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddbwnrx0wl5am"
+path="res://.godot/imported/plate_slide.mp3-068bb306ebf1be633223ebfab011e6f6.mp3str"
+
+[deps]
+
+source_file="res://Assets/Game SFX!/plate_slide.mp3"
+dest_files=["res://.godot/imported/plate_slide.mp3-068bb306ebf1be633223ebfab011e6f6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

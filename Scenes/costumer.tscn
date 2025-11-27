@@ -1,0 +1,118 @@
+[gd_scene load_steps=32 format=3 uid="uid://dvsi8oogq1tf7"]
+
+[ext_resource type="Script" uid="uid://cgmrvlgni1go8" path="res://Scripts/Costumer.gd" id="1_x17rf"]
+[ext_resource type="Texture2D" uid="uid://u204ke1e6nm8" path="res://Assets/1st PROJECT (neinth)/random generated customers/skintone 1.png" id="2_e2h01"]
+[ext_resource type="Texture2D" uid="uid://kwjltx3rpenk" path="res://Assets/1st PROJECT (neinth)/random generated customers/skintone 2.png" id="3_tcjuy"]
+[ext_resource type="Texture2D" uid="uid://ctku67xhmjfxk" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 1 left.png" id="4_oafig"]
+[ext_resource type="Texture2D" uid="uid://dh7qppok75y5p" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 1 mid.png" id="5_usc25"]
+[ext_resource type="Texture2D" uid="uid://0x4a7xlsh8s0" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 1 right.png" id="6_v8up5"]
+[ext_resource type="Texture2D" uid="uid://c0ss4m2c23tq8" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 2 left.png" id="7_ah0d6"]
+[ext_resource type="Texture2D" uid="uid://b104x11jff8w5" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 2 mid.png" id="8_13pxx"]
+[ext_resource type="Texture2D" uid="uid://b60kd228xwxm8" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 2 right.png" id="9_jhf8m"]
+[ext_resource type="Texture2D" uid="uid://bwxx2re8xuwl" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 3 left.png" id="10_2wg0q"]
+[ext_resource type="Texture2D" uid="uid://bnc7ajx1uy321" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 3 mid.png" id="11_1r0qr"]
+[ext_resource type="Texture2D" uid="uid://dojf46k3l4ejc" path="res://Assets/1st PROJECT (neinth)/random generated customers/rambut 3 right.png" id="12_tc2ht"]
+[ext_resource type="Texture2D" uid="uid://duvr5blt4pk42" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 1 left.png" id="13_megis"]
+[ext_resource type="Texture2D" uid="uid://kuiwq01qufjp" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 1 mid.png" id="14_vbe52"]
+[ext_resource type="Texture2D" uid="uid://dq1vxr4ggqkbq" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 1 right.png" id="15_mwywk"]
+[ext_resource type="Texture2D" uid="uid://0sr2od8jupw5" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 2 left.png" id="16_fxk8a"]
+[ext_resource type="Texture2D" uid="uid://bootk5v8b8t1l" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 2 mid.png" id="17_p0jyf"]
+[ext_resource type="Texture2D" uid="uid://diryir1q1siak" path="res://Assets/1st PROJECT (neinth)/random generated customers/baju 2 right.png" id="18_15b7b"]
+[ext_resource type="Texture2D" uid="uid://cekq3im5tcgp2" path="res://Assets/1st PROJECT (neinth)/chicken.png" id="19_5h4ab"]
+[ext_resource type="Texture2D" uid="uid://cswwiuhya2vp4" path="res://Assets/1st PROJECT (neinth)/fih.png" id="20_2qhj0"]
+[ext_resource type="Texture2D" uid="uid://ch40kkjecf0f2" path="res://Assets/1st PROJECT (neinth)/spaghetti.png" id="21_gs7n8"]
+[ext_resource type="Texture2D" uid="uid://dmp2g6preum1r" path="res://Assets/1st PROJECT (neinth)/Steak.png" id="22_kw2g8"]
+[ext_resource type="Texture2D" uid="uid://dbnmu4h6j7u7a" path="res://Assets/1st PROJECT (neinth)/Wine.png" id="23_xexlp"]
+[ext_resource type="Texture2D" uid="uid://4vuutewi7lhi" path="res://Assets/1st PROJECT (neinth)/Soda.png" id="24_ah0d6"]
+[ext_resource type="Texture2D" uid="uid://chx32i4fm17hh" path="res://Assets/1st PROJECT (neinth)/random generated customers/chair.png" id="24_tcjuy"]
+[ext_resource type="Texture2D" uid="uid://7e8xqs44588h" path="res://Assets/1st PROJECT (neinth)/random generated customers/table.png" id="24_tgreq"]
+[ext_resource type="Texture2D" uid="uid://b8x1qe32q71l2" path="res://Assets/1st PROJECT (neinth)/Salad.png" id="25_13pxx"]
+[ext_resource type="Texture2D" uid="uid://bfdrpa62ip75a" path="res://Assets/1st PROJECT (neinth)/bubble text 1.png" id="25_xfrnt"]
+[ext_resource type="Texture2D" uid="uid://cqr6g4irop73v" path="res://Assets/1st PROJECT (neinth)/Pizza.png" id="26_jhf8m"]
+[ext_resource type="Texture2D" uid="uid://gs8rcmpw6vdb" path="res://Assets/1st PROJECT (neinth)/Cake.png" id="27_2wg0q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l8kbg"]
+size = Vector2(1147.5577, 698)
+
+[node name="Costumer" type="Area2D"]
+script = ExtResource("1_x17rf")
+p1_skin = Array[Texture2D]([ExtResource("2_e2h01"), ExtResource("3_tcjuy")])
+p1_hair = Array[Texture2D]([ExtResource("4_oafig"), ExtResource("7_ah0d6"), ExtResource("10_2wg0q")])
+p1_clothes = Array[Texture2D]([ExtResource("13_megis"), ExtResource("16_fxk8a")])
+p2_skin = Array[Texture2D]([ExtResource("2_e2h01"), ExtResource("3_tcjuy")])
+p2_hair = Array[Texture2D]([ExtResource("5_usc25"), ExtResource("8_13pxx"), ExtResource("11_1r0qr")])
+p2_clothes = Array[Texture2D]([ExtResource("14_vbe52"), ExtResource("17_p0jyf")])
+p3_skin = Array[Texture2D]([ExtResource("2_e2h01"), ExtResource("3_tcjuy")])
+p3_hair = Array[Texture2D]([ExtResource("6_v8up5"), ExtResource("9_jhf8m"), ExtResource("12_tc2ht")])
+p3_clothes = Array[Texture2D]([ExtResource("15_mwywk"), ExtResource("18_15b7b")])
+food_sprites = Array[Texture2D]([ExtResource("19_5h4ab"), ExtResource("20_2qhj0"), ExtResource("21_gs7n8"), ExtResource("22_kw2g8"), ExtResource("23_xexlp"), ExtResource("24_ah0d6"), ExtResource("25_13pxx"), ExtResource("26_jhf8m"), ExtResource("27_2wg0q")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(579.27, 339)
+scale = Vector2(1.04, 1)
+shape = SubResource("RectangleShape2D_l8kbg")
+
+[node name="Visuals" type="Node2D" parent="."]
+position = Vector2(706, 326)
+scale = Vector2(0.28813213, 0.28813213)
+
+[node name="Chair" type="Sprite2D" parent="Visuals"]
+texture = ExtResource("24_tcjuy")
+
+[node name="Table" type="Sprite2D" parent="Visuals"]
+texture = ExtResource("24_tgreq")
+
+[node name="Person1" type="Node2D" parent="Visuals"]
+
+[node name="Body" type="Sprite2D" parent="Visuals/Person1"]
+visibility_layer = 2
+texture = ExtResource("2_e2h01")
+
+[node name="Hair" type="Sprite2D" parent="Visuals/Person1"]
+visibility_layer = 4
+z_index = 2
+texture = ExtResource("4_oafig")
+
+[node name="Clothes" type="Sprite2D" parent="Visuals/Person1"]
+visibility_layer = 4
+z_index = 1
+position = Vector2(0, -27.765137)
+texture = ExtResource("16_fxk8a")
+
+[node name="Person2" type="Node2D" parent="Visuals/Person1"]
+
+[node name="Body" type="Sprite2D" parent="Visuals/Person1/Person2"]
+visibility_layer = 2
+texture = ExtResource("2_e2h01")
+
+[node name="Clothes" type="Sprite2D" parent="Visuals/Person1/Person2"]
+visibility_layer = 4
+z_index = 1
+texture = ExtResource("14_vbe52")
+
+[node name="Hair" type="Sprite2D" parent="Visuals/Person1/Person2"]
+visibility_layer = 4
+z_index = 2
+texture = ExtResource("5_usc25")
+
+[node name="Person3" type="Node2D" parent="Visuals"]
+
+[node name="Body" type="Sprite2D" parent="Visuals/Person3"]
+texture = ExtResource("3_tcjuy")
+
+[node name="Clothes" type="Sprite2D" parent="Visuals/Person3"]
+visibility_layer = 4
+z_index = 2
+texture = ExtResource("15_mwywk")
+
+[node name="Hair" type="Sprite2D" parent="Visuals/Person3"]
+visibility_layer = 4
+z_index = 1
+texture = ExtResource("6_v8up5")
+
+[node name="OrderBubble" type="Sprite2D" parent="Visuals"]
+position = Vector2(-277.6504, -20.82378)
+texture = ExtResource("25_xfrnt")
+
+[node name="Food Icon" type="Sprite2D" parent="Visuals/OrderBubble"]
+position = Vector2(-180.47276, -124.94268)

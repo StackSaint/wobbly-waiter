@@ -1,0 +1,303 @@
+[gd_scene load_steps=42 format=3 uid="uid://ddtmu0hx4uflr"]
+
+[ext_resource type="Script" uid="uid://coilh0gb7j7dg" path="res://Scripts/KitchenController.gd" id="1_7u47w"]
+[ext_resource type="Texture2D" uid="uid://cekq3im5tcgp2" path="res://Assets/1st PROJECT (neinth)/chicken.png" id="2_jbuf1"]
+[ext_resource type="Texture2D" uid="uid://cswwiuhya2vp4" path="res://Assets/1st PROJECT (neinth)/fih.png" id="3_cetdd"]
+[ext_resource type="Texture2D" uid="uid://ch40kkjecf0f2" path="res://Assets/1st PROJECT (neinth)/spaghetti.png" id="4_o8uib"]
+[ext_resource type="Texture2D" uid="uid://dmp2g6preum1r" path="res://Assets/1st PROJECT (neinth)/Steak.png" id="5_kr0tx"]
+[ext_resource type="Texture2D" uid="uid://dbnmu4h6j7u7a" path="res://Assets/1st PROJECT (neinth)/Wine.png" id="6_2cl3g"]
+[ext_resource type="Texture2D" uid="uid://bt36pxdvkdwni" path="res://Assets/1st PROJECT (neinth)/Soda.png" id="7_4clir"]
+[ext_resource type="FontFile" uid="uid://xe45rkqfcnsc" path="res://Assets/GUI and FONT wooobbli/VroteirFont-Regular 2.ttf" id="7_cetdd"]
+[ext_resource type="Texture2D" uid="uid://b8x1qe32q71l2" path="res://Assets/1st PROJECT (neinth)/Salad.png" id="8_t5hpn"]
+[ext_resource type="Texture2D" uid="uid://cqr6g4irop73v" path="res://Assets/1st PROJECT (neinth)/Pizza.png" id="9_lkloo"]
+[ext_resource type="Texture2D" uid="uid://gs8rcmpw6vdb" path="res://Assets/1st PROJECT (neinth)/Cake.png" id="10_ykbxl"]
+[ext_resource type="Texture2D" uid="uid://cdyrfqci0o8yk" path="res://Assets/Wooden Button.png" id="11_t5hpn"]
+[ext_resource type="Texture2D" uid="uid://2k3db1tgdknv" path="res://Assets/itch.io/banner itchio.png" id="11_ykbxl"]
+[ext_resource type="Texture2D" uid="uid://bts6ob3vlx1mx" path="res://Assets/Wooden Button Clicked.png" id="12_lkloo"]
+[ext_resource type="Texture2D" uid="uid://wkmdjlnvdeee" path="res://Assets/Wooden Background2.png" id="13_lkloo"]
+[ext_resource type="Texture2D" uid="uid://c20hxvp0nitnn" path="res://Assets/GUI and FONT wooobbli/Controls/IMG_5839.PNG" id="16_5ukof"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vlmwv"]
+texture = ExtResource("13_lkloo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ykbxl"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_32235"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5ukof"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t5hpn"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 202.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lkloo"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 202.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iw6an"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 202.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2l700"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 177.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r0dk1"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 177.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i6vcq"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 177.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bgcuo"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m1yx5"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hc3lq"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 329.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1i8y3"]
+texture = ExtResource("11_t5hpn")
+texture_margin_left = 51.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hqj0s"]
+texture = ExtResource("12_lkloo")
+texture_margin_left = 51.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ocwuj"]
+texture = ExtResource("11_t5hpn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v7v86"]
+texture = ExtResource("12_lkloo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j87t8"]
+texture = ExtResource("12_lkloo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3287f"]
+texture = ExtResource("11_t5hpn")
+texture_margin_left = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ra1nx"]
+texture = ExtResource("12_lkloo")
+texture_margin_left = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rdhyb"]
+texture = ExtResource("12_lkloo")
+texture_margin_left = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wj3rr"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 126.0
+expand_margin_right = 76.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_csig0"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 126.0
+expand_margin_right = 76.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_op5ol"]
+texture = ExtResource("11_t5hpn")
+expand_margin_left = 76.0
+expand_margin_right = 51.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_il1tg"]
+texture = ExtResource("12_lkloo")
+expand_margin_left = 76.0
+expand_margin_right = 51.0
+
+[node name="Kitchen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7u47w")
+food_icons = Array[Texture2D]([ExtResource("2_jbuf1"), ExtResource("3_cetdd"), ExtResource("4_o8uib"), ExtResource("5_kr0tx"), ExtResource("6_2cl3g"), ExtResource("7_4clir"), ExtResource("8_t5hpn"), ExtResource("9_lkloo"), ExtResource("10_ykbxl")])
+custom_font = ExtResource("7_cetdd")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1798.0001, 286)
+scale = Vector2(4.584654, 4.584654)
+texture = ExtResource("11_ykbxl")
+
+[node name="Panel" type="Panel" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 68.0
+offset_top = 41.0
+offset_right = 1091.0
+offset_bottom = 291.0
+
+[node name="PanelContainer" type="PanelContainer" parent="Panel"]
+modulate = Color(1, 1, 1, 0.9764706)
+light_mask = 2
+layout_mode = 0
+offset_left = -59.0
+offset_top = -44.000004
+offset_right = -19.0
+offset_bottom = -4.000004
+scale = Vector2(28.804256, 9.404257)
+theme_override_styles/panel = SubResource("StyleBoxTexture_vlmwv")
+
+[node name="RequiredOrdersGrid" type="HFlowContainer" parent="Panel"]
+light_mask = 30
+visibility_layer = 30
+layout_mode = 0
+offset_left = -15.0
+offset_top = 14.0
+offset_right = 1010.0
+offset_bottom = 269.0
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = -50
+alignment = 1
+
+[node name="Chicken" type="Sprite2D" parent="Panel/RequiredOrdersGrid"]
+visible = false
+position = Vector2(-14, -1)
+scale = Vector2(0.06892083, 0.06892083)
+texture = ExtResource("2_jbuf1")
+
+[node name="Fish" type="Sprite2D" parent="Panel/RequiredOrdersGrid"]
+visible = false
+
+[node name="Spaghetti" type="Sprite2D" parent="Panel/RequiredOrdersGrid"]
+visible = false
+
+[node name="Steak" type="Sprite2D" parent="Panel/RequiredOrdersGrid"]
+visible = false
+
+[node name="Wine" type="Sprite2D" parent="Panel/RequiredOrdersGrid"]
+visible = false
+
+[node name="GridContainer" type="GridContainer" parent="Panel"]
+layout_mode = 1
+offset_left = 5.000001
+offset_top = 325.0
+offset_right = 19933.0
+offset_bottom = 3024.9995
+scale = Vector2(0.05, 0.05)
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 9
+
+[node name="ChickenButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_ykbxl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_32235")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5ukof")
+icon = ExtResource("2_jbuf1")
+
+[node name="FishButton" type="Button" parent="Panel/GridContainer"]
+clip_contents = true
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_t5hpn")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_lkloo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iw6an")
+icon = ExtResource("3_cetdd")
+
+[node name="SpaghettiButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_2l700")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_r0dk1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_i6vcq")
+icon = ExtResource("4_o8uib")
+
+[node name="SteakButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_bgcuo")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_m1yx5")
+theme_override_styles/hover = SubResource("StyleBoxTexture_hc3lq")
+icon = ExtResource("5_kr0tx")
+
+[node name="WineButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_1i8y3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hqj0s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_hqj0s")
+icon = ExtResource("6_2cl3g")
+
+[node name="SodaButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_ocwuj")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_v7v86")
+theme_override_styles/hover = SubResource("StyleBoxTexture_j87t8")
+icon = ExtResource("7_4clir")
+
+[node name="SaladButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_3287f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ra1nx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rdhyb")
+icon = ExtResource("8_t5hpn")
+
+[node name="PizzaButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_wj3rr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_csig0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_csig0")
+icon = ExtResource("9_lkloo")
+
+[node name="CakeButton" type="Button" parent="Panel/GridContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_op5ol")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_il1tg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_il1tg")
+icon = ExtResource("10_ykbxl")
+
+[node name="TimerLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 9.0
+offset_right = 811.0
+offset_bottom = 32.0
+text = "Time: 30"
+
+[node name="TrayBackground" type="PanelContainer" parent="."]
+modulate = Color(1, 1, 1, 0.9764706)
+light_mask = 2
+layout_mode = 0
+offset_left = 25.0
+offset_top = 485.0
+offset_right = 65.0
+offset_bottom = 525.0
+scale = Vector2(27.134218, 3.7917917)
+theme_override_styles/panel = SubResource("StyleBoxTexture_vlmwv")
+
+[node name="TrayUI" type="HBoxContainer" parent="TrayBackground"]
+layout_mode = 2
+
+[node name="TrayCountLabel" type="Label" parent="TrayBackground"]
+layout_mode = 2
+
+[node name="UndoButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 1005.0
+offset_top = 500.0
+offset_right = 3425.0
+offset_bottom = 2168.0
+scale = Vector2(0.07972715, 0.07972715)
+texture_normal = ExtResource("16_5ukof")
+
+[connection signal="pressed" from="Panel/GridContainer/ChickenButton" to="." method="_on_chicken_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/FishButton" to="." method="_on_fish_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/SpaghettiButton" to="." method="_on_spaghetti_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/SteakButton" to="." method="_on_steak_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/WineButton" to="." method="_on_wine_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/SodaButton" to="." method="_on_soda_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/SaladButton" to="." method="_on_salad_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/PizzaButton" to="." method="_on_pizza_button_pressed"]
+[connection signal="pressed" from="Panel/GridContainer/CakeButton" to="." method="_on_cake_button_pressed"]
+[connection signal="pressed" from="UndoButton" to="." method="_on_undo_button_pressed"]
