@@ -39,7 +39,7 @@ var is_restaurant_timer_running: bool = false
 @export_group("Wobble Settings")
 @export var ui_slide_distance: float = 150.0 
 var stability_power: float = 60.0 
-var instability_factor: float = 15.0 
+var instability_factor: float = 1000.0 
 var spawn_queue: Array = []
 var scroll_speed = 100.0
 var wobble_angle: float = 0.0

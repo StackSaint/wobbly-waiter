@@ -262,10 +262,11 @@ icon = ExtResource("10_ykbxl")
 
 [node name="TimerLabel" type="Label" parent="."]
 layout_mode = 0
-offset_left = 164.0
-offset_top = 9.0
-offset_right = 811.0
-offset_bottom = 32.0
+offset_left = 507.0
+offset_top = 510.0
+offset_right = 639.0
+offset_bottom = 552.0
+theme_override_font_sizes/font_size = 30
 text = "Time: 30"
 
 [node name="TrayBackground" type="PanelContainer" parent="."]
