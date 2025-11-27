@@ -56,6 +56,7 @@ func lose_life():
 	lives -= 1
 	current_combo = 0
 	print("Lost life! Remaining: ", lives)
+	lives_changed.emit()
 	if lives <= 0:
 		play_gameover_music()
 		get_tree().change_scene_to_file("res://Scenes/GameOver.tscn")
