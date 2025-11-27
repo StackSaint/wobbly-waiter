@@ -8,10 +8,9 @@ func _ready() -> void:
 
 
 func _on_menu_button_pressed() -> void:
-	GameManager.play_menu_music()
-	get_tree().change_scene_to_file("res://Scenes/start_game.tscn")
+	get_tree().change_scene_to_file("res://Scenes/MainMenu.tscn")
 
 
 func _on_try_again_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/Kitchen.tscn")
 	GameManager.play_game_music()
-	get_tree().change_scene_to_file("res://Scenes/MainMenu.tscn")
