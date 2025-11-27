@@ -20,3 +20,7 @@ func _on_volume_slider_value_changed(value):
 		AudioServer.set_bus_mute(index, false)
 		# linear_to_db converts 0.5 -> -6dB, 1.0 -> 0dB, etc.
 		AudioServer.set_bus_volume_db(index, linear_to_db(value))
+
+
+func _on_menu_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")

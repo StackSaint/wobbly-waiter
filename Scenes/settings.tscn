@@ -40,4 +40,19 @@ max_value = 1.0
 step = 0.05
 value = 1.0
 
+[node name="MenuButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 439.0
+offset_top = 459.0
+offset_right = 1751.0
+offset_bottom = 1171.0
+scale = Vector2(0.20784232, 0.20784232)
+theme_override_colors/font_color = Color(0.92941177, 0.627451, 0.28627452, 1)
+theme_override_fonts/font = ExtResource("3_lhmql")
+theme_override_font_sizes/font_size = 1000
+keep_pressed_outside = true
+text = "Menu"
+flat = true
+
 [connection signal="value_changed" from="VolumeSlider" to="." method="_on_volume_slider_value_changed"]
+[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]

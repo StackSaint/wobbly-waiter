@@ -235,7 +235,7 @@ func handle_sprint(delta):
 	var speed_multiplier = scroll_speed / min_scroll_speed
 	
 	# 4. Make existing customers move faster
-	get_tree().call_group("Customer", "set_speed_modifier", speed_multiplier)
+	get_tree().call_group("Customers", "set_speed_modifier", speed_multiplier)
 	
 	# 5. Make the SPAWNER run faster
 	# If we are 2x faster, wait_time should be 1/2 the original

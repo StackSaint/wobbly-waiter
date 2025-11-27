@@ -1,4 +1,4 @@
-[gd_scene load_steps=42 format=3 uid="uid://ddtmu0hx4uflr"]
+[gd_scene load_steps=43 format=3 uid="uid://ddtmu0hx4uflr"]
 
 [ext_resource type="Script" uid="uid://coilh0gb7j7dg" path="res://Scripts/KitchenController.gd" id="1_7u47w"]
 [ext_resource type="Texture2D" uid="uid://cekq3im5tcgp2" path="res://Assets/1st PROJECT (neinth)/chicken.png" id="2_jbuf1"]
@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://bts6ob3vlx1mx" path="res://Assets/Wooden Button Clicked.png" id="12_lkloo"]
 [ext_resource type="Texture2D" uid="uid://wkmdjlnvdeee" path="res://Assets/Wooden Background2.png" id="13_lkloo"]
 [ext_resource type="Texture2D" uid="uid://c20hxvp0nitnn" path="res://Assets/GUI and FONT wooobbli/Controls/IMG_5839.PNG" id="16_5ukof"]
+[ext_resource type="PackedScene" uid="uid://bkpt20s1tjbqx" path="res://Scenes/pause_menu.tscn" id="17_iw6an"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vlmwv"]
 texture = ExtResource("13_lkloo")
@@ -117,7 +118,7 @@ texture = ExtResource("12_lkloo")
 expand_margin_left = 76.0
 expand_margin_right = 51.0
 
-[node name="Kitchen" type="Control"]
+[node name="Kitchen" type="Control" node_paths=PackedStringArray("orders_container", "timer_label")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -125,6 +126,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_7u47w")
+orders_container = NodePath("Panel/RequiredOrdersGrid")
+timer_label = NodePath("TimerLabel")
 food_icons = Array[Texture2D]([ExtResource("2_jbuf1"), ExtResource("3_cetdd"), ExtResource("4_o8uib"), ExtResource("5_kr0tx"), ExtResource("6_2cl3g"), ExtResource("7_4clir"), ExtResource("8_t5hpn"), ExtResource("9_lkloo"), ExtResource("10_ykbxl")])
 custom_font = ExtResource("7_cetdd")
 
@@ -266,6 +269,7 @@ offset_bottom = 32.0
 text = "Time: 30"
 
 [node name="TrayBackground" type="PanelContainer" parent="."]
+visible = false
 modulate = Color(1, 1, 1, 0.9764706)
 light_mask = 2
 layout_mode = 0
@@ -283,6 +287,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="UndoButton" type="TextureButton" parent="."]
+visible = false
 layout_mode = 0
 offset_left = 1005.0
 offset_top = 500.0
@@ -290,6 +295,8 @@ offset_right = 3425.0
 offset_bottom = 2168.0
 scale = Vector2(0.07972715, 0.07972715)
 texture_normal = ExtResource("16_5ukof")
+
+[node name="PauseMenu" parent="." instance=ExtResource("17_iw6an")]
 
 [connection signal="pressed" from="Panel/GridContainer/ChickenButton" to="." method="_on_chicken_button_pressed"]
 [connection signal="pressed" from="Panel/GridContainer/FishButton" to="." method="_on_fish_button_pressed"]

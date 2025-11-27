@@ -195,6 +195,7 @@ offset_left = 24.0
 offset_top = 345.0
 offset_right = 144.0
 offset_bottom = 423.0
+text = "Timer : "
 
 [node name="Background" type="Sprite2D" parent="."]
 visible = false
@@ -244,6 +245,5 @@ autoplay = "walk"
 shape = SubResource("CircleShape2D_3n0a0")
 
 [node name="PauseMenu" parent="." instance=ExtResource("40_20xtt")]
-visible = false
 
 [connection signal="timeout" from="CustomerSpawner/Timer" to="." method="_on_spawn_timer_timeout"]
